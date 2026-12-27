@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 508" width="400" height="508" role="img" aria-label="Map of the site on AWS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 614" width="400" height="614" role="img" aria-label="Map of the site: Cloudflare in front of AWS">
 <style>text{font-family:Tahoma,Verdana,"DejaVu Sans",sans-serif;fill:#1c1f24}.t{font-size:16px;font-weight:700;text-anchor:middle}.s{font-size:13px;fill:#5a5f68;text-anchor:middle}.l{font-size:13px;fill:#3c4149}path{fill:none;stroke-width:2}.a{stroke:#1f57d0;marker-end:url(#a)}.b{stroke:#2c7a2e;marker-end:url(#b)}</style>
 <defs><marker id="a" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l8 4-8 4z" style="fill:#1f57d0;stroke:none"/></marker><marker id="b" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l8 4-8 4z" style="fill:#2c7a2e;stroke:none"/></marker></defs>
-<rect width="400" height="508" fill="#fff"/>
+<rect width="400" height="614" fill="#fff"/>
 <path class="a" d="M200 62V104"/>
-<text x="208" y="80" class="l" text-anchor="start">zizo.page</text>
-<text x="208" y="96" class="l" text-anchor="start">DNS at Cloudflare</text>
+<text x="208" y="88" class="l" text-anchor="start">zizo.page</text>
+<path class="a" d="M200 168V210"/>
+<g transform="translate(0 106)">
 <path class="a" d="M150 166V186H100V222"/>
 <path class="a" d="M250 166V186H300V222"/>
 <text x="92" y="208" class="l" text-anchor="end">files</text>
@@ -14,10 +15,8 @@
 <path class="b" d="M100 336V294"/>
 <text x="108" y="318" class="l" text-anchor="start">OIDC, no keys</text>
 <text x="108" y="426" class="l" text-anchor="start">commit</text>
-<rect x="112" y="8" width="176" height="52" rx="5" fill="#e8f0fe" stroke="#1f57d0" stroke-width="2"/>
-<text x="200" y="30" class="t">Visitor</text><text x="200" y="48" class="s">browser</text>
 <rect x="112" y="114" width="176" height="52" rx="5" fill="#fff" stroke="#1f57d0" stroke-width="2"/>
-<text x="200" y="136" class="t">CloudFront</text><text x="200" y="154" class="s">HTTPS, ACM certificate</text>
+<text x="200" y="136" class="t">CloudFront</text><text x="200" y="154" class="s">delivers the site</text>
 <rect x="12" y="232" width="176" height="52" rx="5" fill="#fff" stroke="#1f57d0" stroke-width="2"/>
 <text x="100" y="254" class="t">S3</text><text x="100" y="272" class="s">private bucket</text>
 <rect x="212" y="232" width="176" height="52" rx="5" fill="#fff" stroke="#1f57d0" stroke-width="2"/>
@@ -30,4 +29,9 @@
 <text x="100" y="468" class="t">GitHub</text><text x="100" y="486" class="s">content.js</text>
 <text x="300" y="430" class="l" text-anchor="middle">Blue: a visit</text>
 <text x="300" y="450" class="l" text-anchor="middle">Green: a change</text>
+</g>
+<rect x="112" y="8" width="176" height="52" rx="5" fill="#e8f0fe" stroke="#1f57d0" stroke-width="2"/>
+<text x="200" y="30" class="t">Visitor</text><text x="200" y="48" class="s">browser</text>
+<rect x="112" y="114" width="176" height="52" rx="5" fill="#fff" stroke="#1f57d0" stroke-width="2"/>
+<text x="200" y="136" class="t">Cloudflare</text><text x="200" y="154" class="s">DNS, DDoS protection</text>
 </svg>
